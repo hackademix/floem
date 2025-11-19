@@ -466,7 +466,7 @@ impl WindowHandle {
             }
             cx.window_state.clicking.clear();
 
-            #[cfg(any(target_os = "linux", target_os = "freebsd"))]
+            #[cfg(target_os = "freebsd")]
             if self.context_menu.with_untracked(|c| c.is_some()) {
                 // we had a pointer up event
                 // if context menu is still shown
